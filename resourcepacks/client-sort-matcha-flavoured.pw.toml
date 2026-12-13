@@ -1,0 +1,13 @@
+name = "Client Sort - Matcha Flavoured"
+filename = "ClientSort-MatchaFlavoured.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ycqc0i4u/versions/u45KhfSE/ClientSort-MatchaFlavoured.zip"
+hash-format = "sha512"
+hash = "7dac4c8d137c66ccf00eff4375407ad653b844097f3c3c67a585abd69c9e472c27075a414218078b3ed063a4c9b4fd0f80f080b81e74b852023a6e4a1a4d5335"
+
+[update]
+[update.modrinth]
+mod-id = "Ycqc0i4u"
+version = "u45KhfSE"

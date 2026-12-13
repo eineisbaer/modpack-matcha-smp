@@ -12,7 +12,8 @@ Minecraft 26.3, Fabric 0.20.1. Stand 2026-12-13.
 ## Warum nur Client-Mods
 
 - Auf Paper gehen keine Fabric-Inhalts-Mods. Alles in diesem Pack läuft am Client, alle Einträge stehen auf `side = "client"`.
-- **Opt-in** (packwiz fragt beim ersten Start, standardmäßig aus): Distant Horizons (Voxy nicht, weil es OpenGL 4.6 braucht und am Mac nur über GLA läuft, das passt nicht zu Vulkan) und Freecam (Regel 2b beachten).
+- **Distant Horizons ist fest drin** (Vorgabe von Lars: bei Matcha immer DH). Voxy nicht, weil es OpenGL 4.6 braucht und am Mac nur über GLA läuft, das passt nicht zu Vulkan.
+- **Opt-in** (packwiz fragt beim ersten Start, standardmäßig aus): Freecam (Regel 2b beachten).
 - Bewusst nicht dabei: JEI (Server schicken seit 1.21.2 keine Rezepte mehr an den Client, und der Matcha-Autor rät davon ab), Jade, AppleSkin (Matcha hat keinen Hunger), Rechtsklick-Ernte (macht der Server), die Matcha-Mod-Jar (Matcha läuft am Server).
 - Xaero-Minimap: Höhlenmodus nur fair nutzen (Regel 2b).
 
@@ -29,15 +30,15 @@ Minecraft 26.3, Fabric 0.20.1. Stand 2026-12-13.
   ~/go/bin/packwiz pin matcha-flavoured
   ```
   Danach `side` auf `client` setzen und in `config/defaultoptions/options.txt` den Dateinamen in `resourcePacks` anpassen.
-- Dazu: Matcha Block Overlays (Continuity-Variante) und Matcha Flavoured Anvil Fix (für 1.12.9).
+- Dazu: Matcha Block Overlays (Continuity-Variante), Matcha Flavoured Anvil Fix (für 1.12.9) und Client Sort - Matcha Flavoured (für 26.2 gebaut, `max_format` 999, läuft auf 26.3).
 
 ## Inhalt (Auswahl)
 
 - Leistung: Sodium, Sodium Extra, Reese's Sodium Options, Lithium, FerriteCore, ImmediatelyFast, Entity Culling, More Culling, BadOptimizations, Dynamic FPS, Debugify
 - Optik: Iris (ohne Shader, opt-in), Continuity, EMF/ETF, 3D Skin Layers, Not Enough Animations, Visuality, Particle Rain, Better Clouds, LambDynamicLights, Cosy Critters
 - Ton: AmbientSounds, Presence Footsteps, Sound Physics Perfected, Sounds
-- Server-Funktionen: Simple Voice Chat, Distant Horizons (opt-in)
-- Bedienung: Freecam (opt-in), Mod Menu, Mouse Tweaks, Zoomify, Status Effect Bars, Better Advancements, Advancement Plaques, Xaero's Minimap und World Map, Shulker Box Tooltip, Chat Heads, No Chat Reports, Fast IP Ping
+- Server-Funktionen: Simple Voice Chat, Distant Horizons
+- Bedienung: Freecam (opt-in), Client Sort (mit Matcha-Knöpfen als Resourcepack), Resourcify, Mod Menu, Mouse Tweaks, Zoomify, Status Effect Bars, Better Advancements, Advancement Plaques, Xaero's Minimap und World Map, Shulker Box Tooltip, Chat Heads, No Chat Reports, Fast IP Ping
 - Particle Rain, Better Clouds, Cosy Critters, Visuality, AmbientSounds und Better Advancements empfiehlt der Matcha-Autor auf Modrinth.
 
 ## Default Options

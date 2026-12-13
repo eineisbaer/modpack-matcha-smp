@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "3ce52fdd8a9edd98442d38edaaa44b76e12abc90d8a80a5bd3eaf702fc95853d"
+hash = "86f7a7e022ec65d704f78d4bd92e02f2f31ed13b7583888eb9a697de824362c3"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -45,6 +45,11 @@ hash = "c63d433459a0757fccc916fc523050ab42cb2fe85990eefc9d8ed797376abdcb"
 metafile = true
 
 [[files]]
+file = "mods/clientsort.pw.toml"
+hash = "877a6ac3dfa548987b5236fb41eb2a11d033ff4ca7696f3477665f91b64b1a25"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "a4fbfcc300d1be5169c51559f374ecc331fffe5aa8bf666c319c97fb49bf8e10"
 metafile = true
@@ -76,7 +81,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "0d69d3401bb6fdb740cbb2783578905017e3841e4bf77b58aa931c96c4959954"
+hash = "7b5fb26a81dcf26d9ea13763f615b1daf173111b5e2227cd3ef426cd2bf60107"
 metafile = true
 
 [[files]]
@@ -200,6 +205,11 @@ hash = "1c160383081575a11e08d6cfc5594ab9c73ce5616044bc9de980d6cad28184f4"
 metafile = true
 
 [[files]]
+file = "mods/resourcify.pw.toml"
+hash = "d85353466755e2eafac3512eacf4676ed78e58a5bdc235f7de585e139fab0672"
+metafile = true
+
+[[files]]
 file = "mods/shulkerboxtooltip.pw.toml"
 hash = "924abe6b07edaab03b952cfdc174385d7b8b4644ee5269b1ea84e8826939ee3c"
 metafile = true
@@ -257,6 +267,11 @@ metafile = true
 [[files]]
 file = "mods/zoomify.pw.toml"
 hash = "ae86fdc9623a69c6ce19c2a56e03e86277cb2b28ef766dfa47b992b861322d02"
+metafile = true
+
+[[files]]
+file = "resourcepacks/client-sort-matcha-flavoured.pw.toml"
+hash = "ee813496f9fa9b4ff4910a009c04e62a441865cba54a67ccc68fc2d7ce28e060"
 metafile = true
 
 [[files]]

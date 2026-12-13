@@ -2,11 +2,6 @@ name = "Distant Horizons"
 filename = "DistantHorizons-3.4.1-26.3-fabric-neoforge.jar"
 side = "client"
 
-[option]
-optional = true
-default = false
-description = "Distant Horizons: LODs, der Server unterstützt DH laut FAQ. Kostet RAM und GPU, am Mac mit 4 GB vorsichtig."
-
 [download]
 url = "https://cdn.modrinth.com/data/uCdwusMi/versions/IhoXrCRh/DistantHorizons-3.4.1-26.3-fabric-neoforge.jar"
 hash-format = "sha512"
