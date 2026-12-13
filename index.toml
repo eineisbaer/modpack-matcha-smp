@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "2445a7d984dfad785881a517f7a7fdcbd321980405f26962bbc88928c0635cd8"
+hash = "3ce52fdd8a9edd98442d38edaaa44b76e12abc90d8a80a5bd3eaf702fc95853d"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
