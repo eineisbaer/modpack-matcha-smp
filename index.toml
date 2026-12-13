@@ -125,6 +125,11 @@ hash = "86728cbc57c7646bb6d7d5838e65187e5335b319172e6dee8e78a455ffe02f40"
 metafile = true
 
 [[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "3d6fc010a21b6a5796617ac6eb9cac3767470acd82f387c64a3883c90a7e48e6"
+metafile = true
+
+[[files]]
 file = "mods/freecam.pw.toml"
 hash = "2fb7591a687004d9ce5b9a509ae7b8d6d20680ce0dec4fcde81720d6d064d510"
 metafile = true
@@ -247,6 +252,11 @@ metafile = true
 [[files]]
 file = "mods/visuality.pw.toml"
 hash = "6d85ebb4bc055216332e0da104eea50da815590f1e36597d65f858e35500a5a4"
+metafile = true
+
+[[files]]
+file = "mods/x-plus-autofish.pw.toml"
+hash = "8ca45cecb5c6ac855f48d466221626cd35bbec8d6da73ee6b4a1506ad209a25e"
 metafile = true
 
 [[files]]

@@ -38,7 +38,7 @@ Minecraft 26.3, Fabric 0.20.1. Stand 2026-12-13.
 - Optik: Iris (ohne Shader, opt-in), Continuity, EMF/ETF, 3D Skin Layers, Not Enough Animations, Visuality, Particle Rain, Better Clouds, LambDynamicLights, Cosy Critters
 - Ton: AmbientSounds, Presence Footsteps, Sound Physics Perfected, Sounds
 - Server-Funktionen: Simple Voice Chat, Distant Horizons
-- Bedienung: Freecam (opt-in), Client Sort (mit Matcha-Knöpfen als Resourcepack), Resourcify, Mod Menu, Mouse Tweaks, Zoomify, Status Effect Bars, Better Advancements, Advancement Plaques, Xaero's Minimap und World Map, Shulker Box Tooltip, Chat Heads, No Chat Reports, Fast IP Ping
+- Bedienung: XPlus Autofish (Regel 2d: kein AFK-Fischen, Makro nur mit Blick auf den Bildschirm), Freecam (opt-in), Client Sort (mit Matcha-Knöpfen als Resourcepack), Resourcify, Mod Menu, Mouse Tweaks, Zoomify, Status Effect Bars, Better Advancements, Advancement Plaques, Xaero's Minimap und World Map, Shulker Box Tooltip, Chat Heads, No Chat Reports, Fast IP Ping
 - Particle Rain, Better Clouds, Cosy Critters, Visuality, AmbientSounds und Better Advancements empfiehlt der Matcha-Autor auf Modrinth.
 
 ## Default Options
