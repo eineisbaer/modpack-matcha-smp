@@ -38,8 +38,14 @@ Minecraft 26.3, Fabric 0.20.1. Stand 2026-12-13.
 - Optik: Iris (ohne Shader, opt-in), Continuity, EMF/ETF, 3D Skin Layers, Not Enough Animations, Visuality, Particle Rain, Better Clouds, LambDynamicLights, Cosy Critters
 - Ton: AmbientSounds, Presence Footsteps, Sound Physics Perfected, Sounds
 - Server-Funktionen: Simple Voice Chat, Distant Horizons
-- Bedienung: Simple Auto Fishing (Regel 2d: kein AFK-Fischen, Makro nur mit Blick auf den Bildschirm), Freecam (opt-in), Client Sort (mit Matcha-Knöpfen als Resourcepack), Resourcify, Mod Menu, Mouse Tweaks, Zoomify, Status Effect Bars, Better Advancements, Advancement Plaques, Xaero's Minimap und World Map, Shulker Box Tooltip, Chat Heads, No Chat Reports, Fast IP Ping
+- Bedienung: AutoFish for Everyone (Regel 2d: kein AFK-Fischen, Makro nur mit Blick auf den Bildschirm), Freecam (opt-in), Client Sort (mit Matcha-Knöpfen als Resourcepack), Resourcify, Mod Menu, Mouse Tweaks, Zoomify, Status Effect Bars, Better Advancements, Advancement Plaques, Xaero's Minimap und World Map, Shulker Box Tooltip, Chat Heads, No Chat Reports, Fast IP Ping
 - Particle Rain, Better Clouds, Cosy Critters, Visuality, AmbientSounds und Better Advancements empfiehlt der Matcha-Autor auf Modrinth.
+
+## AutoFish for Everyone auf 26.3
+
+- Es gibt nur einen Build für 26.2 (`autofish-8.0.1-26.2-fabric.jar`, verlangt `minecraft >=26.2`). Der Eintrag ist mit `packwiz pin` festgehalten.
+- Abgleich der Aufrufe gegen den 26.3-Client und die Fabric API: 142 von 143 vorhanden. Es fehlt `LocalPlayer.drop(boolean)`, das nur der Item-Filter nutzt (wirft geangelte Items weg). Der Filter ist standardmäßig leer und geht laut Autor im Multiplayer nicht. **Item-Filter nicht befüllen**, sonst stürzt das Spiel beim nächsten passenden Fang ab (`NoSuchMethodError`).
+- Erscheint ein Build für 26.3: `packwiz unpin autofish-for-everyone`, `packwiz update autofish-for-everyone`, `side` auf `client` setzen.
 
 ## Default Options
 

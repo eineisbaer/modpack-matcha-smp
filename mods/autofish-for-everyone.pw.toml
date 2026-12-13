@@ -1,0 +1,14 @@
+name = "AutoFish for Everyone!"
+filename = "autofish-8.0.1-26.2-fabric.jar"
+side = "client"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/2WglSFNV/versions/2N35l1Ar/autofish-8.0.1-26.2-fabric.jar"
+hash-format = "sha512"
+hash = "80e8883531cf9b4e32f5ca1a9509b72b79585e68bd98a5d5a6147f89f5680e96288f4a09d21b744c1f3f3a0859b3d199f8fc947dee53e42f6a190ceefcb7a71b"
+
+[update]
+[update.modrinth]
+mod-id = "2WglSFNV"
+version = "2N35l1Ar"

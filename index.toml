@@ -20,6 +20,11 @@ hash = "220a55f27ae0b5dbcf111bc720ff9b0e3c1255b095dcc80ec77f25bc7bc0d07d"
 metafile = true
 
 [[files]]
+file = "mods/autofish-for-everyone.pw.toml"
+hash = "40addceb63ae8add0c561414f838db5da777f471a07eb351f161124a7d74d2a9"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "6dfc11687f0e0f28dbda4b13c0f809460f569c20cabd2d6714889d3f5344ec06"
 metafile = true
@@ -212,11 +217,6 @@ metafile = true
 [[files]]
 file = "mods/shulkerboxtooltip.pw.toml"
 hash = "924abe6b07edaab03b952cfdc174385d7b8b4644ee5269b1ea84e8826939ee3c"
-metafile = true
-
-[[files]]
-file = "mods/simple-auto-fishing.pw.toml"
-hash = "3045234aafb103fc712d67a5c61500f474edceec06ec69b5be8d3916bc76a4b8"
 metafile = true
 
 [[files]]
