@@ -1,0 +1,13 @@
+name = "Simple Auto Fishing"
+filename = "simpleautofishing-1.8.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/1QiuaW2I/versions/xfdMQvi4/simpleautofishing-1.8.1.jar"
+hash-format = "sha512"
+hash = "493677253b35704af8e613fb1ede95ebcc2ee15c9c66bc7acfa30b8ed3594f26ecfe6b48db76fca94515959f9ef68b7e76e5f8d1ce5d151c13085e6b86faeed6"
+
+[update]
+[update.modrinth]
+mod-id = "1QiuaW2I"
+version = "xfdMQvi4"
