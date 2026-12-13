@@ -1,0 +1,13 @@
+name = "Matcha SMP Client"
+author = "lars"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "eb86cf78c996fb34f01c72302f325fdbb418e9cce8f0a0936a24e8b5e52f4433"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"

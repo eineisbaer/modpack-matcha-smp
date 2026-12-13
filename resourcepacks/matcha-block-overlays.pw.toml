@@ -1,0 +1,13 @@
+name = "Matcha Block Overlays"
+filename = "Matcha Block Overlays 2+continuity.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/NsganuaN/versions/IcpWfApp/Matcha%20Block%20Overlays%202%2Bcontinuity.zip"
+hash-format = "sha512"
+hash = "f3a227ab60e8b1e5dc329abb52a82104441c3f899796b7e10773a23b9d88583cec2bb0a172960e949b54bd09c28d814f2ae359c4d43d944eaf77f66bf7a69ad5"
+
+[update]
+[update.modrinth]
+mod-id = "NsganuaN"
+version = "IcpWfApp"

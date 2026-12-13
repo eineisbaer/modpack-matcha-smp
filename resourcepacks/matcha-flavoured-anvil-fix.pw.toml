@@ -1,0 +1,13 @@
+name = "Matcha Flavoured Anvil Fix"
+filename = "MF Anvil Fix.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ijx9aRmi/versions/WVSJiqZs/MF%20Anvil%20Fix.zip"
+hash-format = "sha512"
+hash = "05b8baa04f32345ab97dec3d783c64153c7cc3dd754c78abc59adad30fb9bbe9c1338e0a0d052806535991ed3a751de96a7d6cbc6ff43e359a5783ae6617647c"
+
+[update]
+[update.modrinth]
+mod-id = "Ijx9aRmi"
+version = "WVSJiqZs"
