@@ -18,6 +18,7 @@ Minecraft 26.3, Fabric 0.20.1. Stand 2026-12-13.
 
 ## Matcha-Resourcepack
 
+- Der Server schickt **kein** Resourcepack (geprüft beim ersten Join am 2026-12-13: `server-resource-packs/` leer). Das Pack hier ist also Pflicht.
 - `resourcepacks/matcha-flavoured.pw.toml` ist das offizielle Matcha-Resourcepack `MFRP_1_12_9_26_3.zip`. Ohne es haben Matcha-Items falsche Namen und Vanilla-Texturen.
 - Die Version muss zur Matcha-Version am Server passen. Der Eintrag ist mit `packwiz pin` festgenagelt, weil `packwiz update` sonst die Mod-Jar der neuesten Version zieht.
 - Server aktualisiert (MOTD zeigt z.B. "MATCHA 1.12.10")? Dann:
